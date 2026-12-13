@@ -14,6 +14,7 @@ jobs:
           mkdir -p app/src/main/res/drawable
           cp icon.png app/src/main/res/drawable/icon.png
           sed -i 's/<application /<application android:icon="@drawable\/icon" /' app/src/main/AndroidManifest.xml
+          sed -i 's/Dragon Wallpaper/MrixduXsmooth/' app/src/main/AndroidManifest.xml
           gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: dragon-apk, path: app/build/outputs/apk/debug/app-debug.apk }
