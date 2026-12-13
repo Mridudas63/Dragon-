@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
-            - run: |
+      - run: |
           unzip -o dragon_wallpaper.zip
           mkdir -p app/src/main/res/drawable
           cp icon.png app/src/main/res/drawable/icon.png
